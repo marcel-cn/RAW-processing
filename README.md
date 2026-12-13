@@ -1,5 +1,7 @@
 # RAW-processing
 Raw Workflow processing and automation
+
+Script created for use in MS Windows 11 with Powershell.
 ## Desqueeze Anamorphic RAW-files for use in Lightroom Clasic
 As for now, Adobe LrC doesn't have any workflow to process Anamorph RAW-files directly.
 Yes, you could open them with Adobe Bridge and process it directly in Adobe CameraRAW. There is an anamorph correction availble. But the results are not written to your LrC Catalog.
